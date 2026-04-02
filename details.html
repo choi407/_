@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product — CHOI</title>
+  <meta name="description" content="Product detail — CHOI, Karbi Anglong, Assam." />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .details-main-img {
+      transition: opacity 0.35s ease, transform 0.9s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    }
+
+    /* Related products strip */
+    .related-strip {
+      padding: 100px 60px;
+      border-top: 1px solid rgba(255,255,255,0.05);
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .related-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-top: 50px;
+    }
+
+    .related-card {
+      text-decoration: none;
+      display: block;
+      overflow: hidden;
+    }
+
+    .related-card img {
+      width: 100%;
+      aspect-ratio: 3/4;
+      object-fit: cover;
+      transition: transform 1s cubic-bezier(0.25, 0.46, 0.45, 0.94), filter 0.5s ease;
+      filter: brightness(0.8);
+    }
+
+    .related-card:hover img {
+      transform: scale(1.05);
+      filter: brightness(0.65);
+    }
+
+    .related-card-name {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      color: var(--white);
+      display: block;
+      padding-top: 14px;
+    }
+
+    .related-card-sub {
+      font-size: 0.65rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold-muted);
+      margin-top: 4px;
+      display: block;
+    }
+
+    @media (max-width: 900px) {
+      .related-strip { padding: 60px 30px; }
+      .related-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 500px) {
+      .related-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor"></div>
+  <div class="cursor-follower"></div>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="index.html" class="nav-logo">CHOÍ</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="showroom.html">Collection</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="showroom.html">Collection</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <!-- ── DETAILS ── -->
+  <div class="details-wrapper">
+
+    <a href="showroom.html" class="details-back reveal">Back to Collection</a>
+
+    <div class="details-layout" style="margin-top: 50px;">
+
+      <!-- LEFT: IMAGES -->
+      <div class="reveal">
+        <div class="details-main-img-wrap">
+          <img id="details-main-img" class="details-main-img" src="" alt="Product" />
+        </div>
+        <div class="details-thumbs" id="details-thumbs">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <!-- RIGHT: INFO -->
+      <div class="details-info reveal reveal-delay-2">
+
+        <span class="details-collection" id="details-collection">CHOI Collection</span>
+
+        <h1 class="details-name" id="details-name">—</h1>
+
+        <p class="details-subtitle" id="details-subtitle">—</p>
+
+        <div class="gold-line-left"></div>
+
+        <p class="details-description" id="details-description">
+          Loading product details...
+        </p>
+
+        <div class="details-divider"></div>
+
+        <div class="details-meta">
+          <div class="details-meta-row">
+            <span class="details-meta-label">Material</span>
+            <span class="details-meta-value" id="meta-material">—</span>
+          </div>
+          <div class="details-meta-row">
+            <span class="details-meta-label">Origin</span>
+            <span class="details-meta-value" id="meta-origin">—</span>
+          </div>
+          <div class="details-meta-row">
+            <span class="details-meta-label">Season</span>
+            <span class="details-meta-value" id="meta-season">—</span>
+          </div>
+          <div class="details-meta-row">
+            <span class="details-meta-label">Fit</span>
+            <span class="details-meta-value" id="meta-fit">—</span>
+          </div>
+          <div class="details-meta-row" style="border-bottom: 1px solid rgba(212,175,55,0.2);">
+            <span class="details-meta-label" style="color: var(--gold-muted);">Price</span>
+            <span class="details-meta-value" id="meta-price" style="font-family: var(--font-display); font-size: 1.5rem; color: var(--gold); letter-spacing: 0.05em;">—</span>
+          </div>
+        </div>
+
+        <div class="details-actions">
+          <a href="contact.html" class="btn-primary" style="text-align:center;"><span>Inquire About This Piece</span></a>
+          <a href="showroom.html" class="btn-secondary" style="text-align:center;"><span>Continue Browsing</span></a>
+        </div>
+
+        <!-- Care note -->
+        <div style="margin-top: 50px; padding: 24px; border: 1px solid rgba(212,175,55,0.1); background: rgba(212,175,55,0.02);">
+          <span style="font-size: 0.6rem; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold-muted); display: block; margin-bottom: 10px;">Care & Authenticity</span>
+          <p style="font-size: 0.8rem; color: var(--grey); line-height: 1.8; font-family: var(--font-editorial); font-style: italic;">
+            Each CHOI piece is produced in limited numbers in Karbi Anglong, Assam. Dry clean or hand-wash in cold water. Authenticity certificate included with every garment.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ── RELATED PRODUCTS ── -->
+  <div class="related-strip">
+    <div class="section-header reveal">
+      <span class="section-label">Also from CHOI</span>
+      <div class="gold-line"></div>
+      <h2 class="section-title" style="font-size: clamp(1.8rem, 4vw, 2.8rem);">Continue Exploring</h2>
+    </div>
+    <div class="related-grid reveal">
+      <a href="details.html?product=black" class="related-card">
+        <img src="black.jpg" alt="Black" loading="lazy" />
+        <span class="related-card-name">Black</span>
+        <span class="related-card-sub">Essentials</span>
+      </a>
+      <a href="details.html?product=maroon" class="related-card">
+        <img src="maroon.jpg" alt="Maroon" loading="lazy" />
+        <span class="related-card-name">Maroon</span>
+        <span class="related-card-sub">Archive</span>
+      </a>
+      <a href="details.html?product=gold" class="related-card">
+        <img src="Gold.jpg" alt="Gold" loading="lazy" />
+        <span class="related-card-name">Gold</span>
+        <span class="related-card-sub">Prestige</span>
+      </a>
+      <a href="details.html?product=nehru" class="related-card">
+        <img src="nehru.jpg" alt="Nehru" loading="lazy" />
+        <span class="related-card-name">Nehru</span>
+        <span class="related-card-sub">Cultural</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="footer-top">
+      <div>
+        <span class="footer-brand">CHOI</span>
+        <p class="footer-tagline">A luxury fashion house rooted in the highlands of Karbi Anglong, Assam. Crafted in Culture. Designed for Presence.</p>
+      </div>
+      <div>
+        <span class="footer-col-title">Navigation</span>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="showroom.html">Collection</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <span class="footer-col-title">Collection</span>
+        <ul class="footer-links">
+          <li><a href="details.html?product=black">Black</a></li>
+          <li><a href="details.html?product=maroon">Maroon</a></li>
+          <li><a href="details.html?product=gold">Gold</a></li>
+          <li><a href="details.html?product=nehru">Nehru</a></li>
+          <li><a href="details.html?product=ss19">SS19</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2024 CHOI. All rights reserved.</span>
+      <span class="footer-origin">CHOI — Karbi Anglong, Assam</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

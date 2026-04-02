@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — CHOI</title>
+  <meta name="description" content="Get in touch with CHOI — Karbi Anglong, Assam." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor"></div>
+  <div class="cursor-follower"></div>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="index.html" class="nav-logo">CHOÍ</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="showroom.html">Collection</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="showroom.html">Collection</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <!-- ── CONTACT ── -->
+  <div class="contact-wrapper">
+    <div class="contact-inner">
+
+      <!-- Header -->
+      <div class="contact-header reveal">
+        <span class="section-label">Reach Out</span>
+        <div class="gold-line" style="margin-bottom: 20px;"></div>
+        <h1 class="contact-title">Contact</h1>
+        <p class="contact-sub">For inquiries, commissions, and collaborations</p>
+      </div>
+
+      <!-- Form -->
+      <form class="contact-form reveal reveal-delay-1" id="contact-form" novalidate>
+
+        <div class="form-field">
+          <label class="form-label" for="name">Your Name</label>
+          <input class="form-input" type="text" id="name" name="name" placeholder="Full name" required autocomplete="name" />
+        </div>
+
+        <div class="form-field">
+          <label class="form-label" for="email">Email Address</label>
+          <input class="form-input" type="email" id="email" name="email" placeholder="your@email.com" required autocomplete="email" />
+        </div>
+
+        <div class="form-field">
+          <label class="form-label" for="subject">Subject</label>
+          <input class="form-input" type="text" id="subject" name="subject" placeholder="Inquiry type" />
+        </div>
+
+        <div class="form-field">
+          <label class="form-label" for="message">Message</label>
+          <textarea class="form-textarea" id="message" name="message" placeholder="Tell us about your inquiry..." required></textarea>
+        </div>
+
+        <div class="contact-submit">
+          <button type="submit" class="btn-primary" style="border: none; cursor: pointer;">
+            <span>Send Message</span>
+          </button>
+          <p style="
+            font-size: 0.65rem;
+            letter-spacing: 0.15em;
+            color: var(--grey-dark);
+            margin-top: 20px;
+            font-family: var(--font-editorial);
+            font-style: italic;
+          ">We respond within 24–48 hours.</p>
+        </div>
+
+      </form>
+
+      <!-- Success -->
+      <div id="success-msg" class="success-msg">
+        <div style="
+          width: 50px; height: 50px;
+          border: 1px solid var(--gold);
+          border-radius: 50%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          margin: 0 auto 24px;
+          font-size: 1.2rem;
+          color: var(--gold);
+        ">✓</div>
+        <p class="success-msg-title">Message Received</p>
+        <p class="success-msg-sub">Thank you. We will be in touch shortly.</p>
+        <div class="gold-line" style="margin: 30px auto;"></div>
+        <a href="index.html" class="btn-secondary" style="margin-top: 10px;"><span>Return Home</span></a>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="contact-info reveal reveal-delay-3">
+        <div class="contact-info-item">
+          <span class="contact-info-label">Location</span>
+          <span class="contact-info-value">Karbi Anglong, Assam</span>
+          <span class="contact-info-value" style="font-size: 0.75rem; color: var(--grey-dark); margin-top: 2px;">Northeast India</span>
+        </div>
+        <div class="contact-info-item">
+          <span class="contact-info-label">Availability</span>
+          <span class="contact-info-value">By Appointment</span>
+          <span class="contact-info-value" style="font-size: 0.75rem; color: var(--grey-dark); margin-top: 2px;">Mon – Sat</span>
+        </div>
+        <div class="contact-info-item">
+          <span class="contact-info-label">Response</span>
+          <span class="contact-info-value">24–48 Hours</span>
+          <span class="contact-info-value" style="font-size: 0.75rem; color: var(--grey-dark); margin-top: 2px;">All inquiries</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="footer-top">
+      <div>
+        <span class="footer-brand">CHOI</span>
+        <p class="footer-tagline">A luxury fashion house rooted in the highlands of Karbi Anglong, Assam. Crafted in Culture. Designed for Presence.</p>
+      </div>
+      <div>
+        <span class="footer-col-title">Navigation</span>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="showroom.html">Collection</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <span class="footer-col-title">Collection</span>
+        <ul class="footer-links">
+          <li><a href="details.html?product=black">Black</a></li>
+          <li><a href="details.html?product=maroon">Maroon</a></li>
+          <li><a href="details.html?product=gold">Gold</a></li>
+          <li><a href="details.html?product=nehru">Nehru</a></li>
+          <li><a href="details.html?product=ss19">SS19</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2024 CHOI. All rights reserved.</span>
+      <span class="footer-origin">CHOI — Karbi Anglong, Assam</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
